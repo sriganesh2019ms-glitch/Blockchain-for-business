@@ -113,6 +113,10 @@ return name;
 }
 ```
 OUTPUT
+
+<img width="1917" height="972" alt="image" src="https://github.com/user-attachments/assets/99ef8b6e-7ed8-414d-a08b-e8ac354ce8cf" />
+
+
 # Deploying Transaction in Remix
 7
 # Contract Creation Output in Command Prompt
